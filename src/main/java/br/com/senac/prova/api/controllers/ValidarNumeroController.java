@@ -16,10 +16,10 @@ import org.springframework.web.bind.annotation.RequestParam;
 public class ValidarNumeroController {
 
     @GetMapping("/validarNumero")
-    public ResponseEntity<ValidarNumeroResponseDTO> validarNumero (@RequestParam double numero1){
+    public ResponseEntity<ValidarNumeroResponseDTO> validarNumero (@RequestParam double numero){
 
         ValidarNumeroResponseDTO restoDivisao = new ValidarNumeroResponseDTO();
-        restoDivisao.setRestoDivisao(numero1 % 2);
+        restoDivisao.setRestoDivisao(numero % 2);
 
         if (restoDivisao.getRestoDivisao() == 0 ){
             restoDivisao.setImpaPar("O número é par");
