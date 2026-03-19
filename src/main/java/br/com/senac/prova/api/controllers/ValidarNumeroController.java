@@ -22,11 +22,11 @@ public class ValidarNumeroController {
         restoDivisao.setRestoDivisao(numero % 2);
 
         if (restoDivisao.getRestoDivisao() == 0 ){
-            restoDivisao.setImpaPar("O número é par");
+            restoDivisao.setImparPar("O número é par");
         }
 
         else {
-                restoDivisao.setImpaPar("O número é ímpar");
+                restoDivisao.setImparPar("O número é ímpar");
         }
 
         return ResponseEntity.ok(restoDivisao);

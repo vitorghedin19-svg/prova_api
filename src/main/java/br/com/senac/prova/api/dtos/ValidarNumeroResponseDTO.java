@@ -3,7 +3,7 @@ package br.com.senac.prova.api.dtos;
 public class ValidarNumeroResponseDTO {
 
     private double restoDivisao;
-    private String impaPar;
+    private String imparPar;
 
     public double getRestoDivisao() {
         return restoDivisao;
@@ -13,11 +13,11 @@ public class ValidarNumeroResponseDTO {
         this.restoDivisao = restoDivisao;
     }
 
-    public String getImpaPar() {
-        return impaPar;
+    public String getImparPar() {
+        return imparPar;
     }
 
-    public void setImpaPar(String impaPar) {
-        this.impaPar = impaPar;
+    public void setImparPar(String imparPar) {
+        this.imparPar = imparPar;
     }
 }
