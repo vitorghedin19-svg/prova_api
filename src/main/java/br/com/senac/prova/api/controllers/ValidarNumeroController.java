@@ -19,7 +19,7 @@ public class ValidarNumeroController {
     public ResponseEntity<ValidarNumeroResponseDTO> validarNumero (@RequestParam double numero1){
 
         ValidarNumeroResponseDTO restoDivisao = new ValidarNumeroResponseDTO();
-        restoDivisao.setRestoDivisao(numero1%2);
+        restoDivisao.setRestoDivisao(numero1 % 2);
 
         if (restoDivisao.getRestoDivisao() == 0 ){
             restoDivisao.setImpaPar("O número é par");
