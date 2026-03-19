@@ -15,6 +15,7 @@ import org.springframework.web.bind.annotation.RequestParam;
 
 public class ValidarNumeroController {
 
+    @GetMapping("/validarNumero")
     public ResponseEntity<ValidarNumeroResponseDTO> validarNumero (@RequestParam double numero1){
 
         ValidarNumeroResponseDTO restoDivisao = new ValidarNumeroResponseDTO();
